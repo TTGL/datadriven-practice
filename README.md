@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-29 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-11-28 |
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Easy | 2026-11-28 |
 | [The Trapped Pool](./practice/python/the-trapped-pool) | Python | Hard | 2026-11-27 |
