@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Who Comes Early](./practice/sql/who-comes-early) | SQL | Easy | 2026-12-02 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Easy | 2026-12-01 |
 | [The First Class Function](./practice/python/the-first-class-function) | Python | Medium | 2026-12-01 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Easy | 2026-11-30 |
