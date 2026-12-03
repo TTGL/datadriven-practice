@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Field Counter](./practice/python/the-field-counter) | Python | Easy | 2026-12-03 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-02 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Easy | 2026-12-02 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Easy | 2026-12-01 |
