@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-12-05 |
 | [The Value Sorter](./practice/python/the-value-sorter) | Python | Easy | 2026-12-05 |
 | [The Flat Mapper](./practice/python/the-flat-mapper) | Python | Medium | 2026-12-04 |
 | [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Medium | 2026-12-04 |
