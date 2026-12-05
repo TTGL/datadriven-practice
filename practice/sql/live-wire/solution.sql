@@ -1,8 +1,11 @@
 WITH cte AS (
   SELECT
-    ff.*,
+    flag_name,
+    owner,
+    enabled,
+    updated,
     ROW_NUMBER() OVER (PARTITION BY flag_name ORDER BY updated DESC) AS rn
-  FROM feat_flags ff
+  FROM feat_flags
 )
 SELECT
   flag_name,
