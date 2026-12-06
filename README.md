@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Closing Bell](./practice/python/closing-bell) | Python | Medium | 2026-11-24 |
 | [Three That Hold](./practice/python/three-that-hold) | Python | Medium | 2026-11-23 |
 | [Top Product Categories](./practice/sql/top-product-categories) | SQL | Medium | 2026-11-23 |
-| [Top Performing Models](./practice/sql/top-performing-models) | SQL | Easy | 2026-11-22 |
+| [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-11-21 |
 | [Q by Q](./practice/sql/q-by-q) | SQL | Medium | 2026-11-21 |
