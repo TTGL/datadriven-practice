@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [The Value Sorter](./practice/python/the-value-sorter) | Python | Easy | 2026-12-05 |
 | [The Flat Mapper](./practice/python/the-flat-mapper) | Python | Medium | 2026-12-04 |
 | [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Medium | 2026-12-04 |
-| [Below the Line](./practice/sql/below-the-line) | SQL | Medium | 2026-12-03 |
+| [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-12-03 |
 | [The Field Counter](./practice/python/the-field-counter) | Python | Easy | 2026-12-03 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-02 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-12-02 |
