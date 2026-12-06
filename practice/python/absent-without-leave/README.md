@@ -2,7 +2,7 @@
 
 *Between the first name and the last, the ones who never showed. Account for them.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/absent_without_leave)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/absent_without_leave)
 
 ## How it went
 
