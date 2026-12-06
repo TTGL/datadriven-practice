@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [The First Class Function](./practice/python/the-first-class-function) | Python | Medium | 2026-12-01 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Easy | 2026-11-30 |
 | [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Medium | 2026-11-30 |
-| [The Word Families](./practice/python/the-word-families) | Python | Medium | 2026-11-29 |
+| [The Word Families](./practice/python/the-word-families) | Python | Hard | 2026-11-29 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-29 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-11-28 |
 | [Error Severity Buckets](./practice/sql/error-severity-buckets) | SQL | Hard | 2026-11-28 |
