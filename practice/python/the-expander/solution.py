@@ -1,5 +1,4 @@
 def rle_decode(encoded):
-    letters = [l for l in encoded if l.isalpha()]
     multiplier = str()
     output = str()
     
