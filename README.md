@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Quantile Calculator](./practice/python/quantile-calculator) | Python | Hard | 2026-12-10 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-12-10 |
 | [The Expander](./practice/python/the-expander) | Python | Medium | 2026-12-10 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-12-10 |
