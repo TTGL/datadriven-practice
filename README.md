@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-12-11 |
 | [The Dependency Resolver](./practice/python/the-dependency-resolver) | Python | Hard | 2026-12-10 |
 | [Quantile Calculator](./practice/python/quantile-calculator) | Python | Hard | 2026-12-10 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-12-10 |
