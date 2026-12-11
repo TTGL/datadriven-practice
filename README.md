@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-12-11 |
 | [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-12-11 |
 | [The Window Cleaner](./practice/python/the-window-cleaner) | Python | Medium | 2026-12-11 |
 | [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-12-11 |
