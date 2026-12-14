@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-12-13 |
-| [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Medium | 2026-12-13 |
+| [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Easy | 2026-12-13 |
 | [The Spaces Between](./practice/python/the-spaces-between) | Python | Hard | 2026-12-13 |
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-12-12 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-12 |
