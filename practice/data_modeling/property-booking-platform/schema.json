@@ -1,0 +1,192 @@
+{
+  "tables": [
+    {
+      "name": "guests",
+      "columns": [
+        {
+          "name": "guest_id",
+          "type": "UUID",
+          "key": "sk"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "email",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "bookings",
+      "columns": [
+        {
+          "name": "booking_id",
+          "type": "UUID",
+          "key": "sk"
+        },
+        {
+          "name": "property_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "guest_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "active_from",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "active_to",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "guest_rating",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "host_rating",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "price",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "hosts",
+      "columns": [
+        {
+          "name": "host_id",
+          "type": "UUID",
+          "key": "sk"
+        },
+        {
+          "name": "name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "email",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    },
+    {
+      "name": "properties",
+      "columns": [
+        {
+          "name": "property_id",
+          "type": "UUID",
+          "key": "sk"
+        },
+        {
+          "name": "host_id",
+          "type": "UUID",
+          "key": "fk"
+        },
+        {
+          "name": "type",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "rooms_amt",
+          "type": "INT"
+        },
+        {
+          "name": "initial_price",
+          "type": "DECIMAL"
+        },
+        {
+          "name": "country_code",
+          "type": "CHAR"
+        },
+        {
+          "name": "address",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "created_at",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "type": "TIMESTAMP"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "properties",
+        "column": "host_id",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "hosts",
+        "column": "host_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "bookings",
+        "column": "property_id",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "properties",
+        "column": "property_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "bookings",
+        "column": "guest_id",
+        "cardinality": "zeroOrMany"
+      },
+      "to": {
+        "table": "guests",
+        "column": "guest_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
