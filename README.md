@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-19 |
 | [The Weight of the Book](./practice/python/the-weight-of-the-book) | Python | Easy | 2026-12-18 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-12-18 |
 | [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-17 |
