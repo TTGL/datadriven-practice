@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Clearance Shelf](./practice/python/the-clearance-shelf) | Python | Medium | 2026-12-21 |
 | [Vital Signs](./practice/python/vital-signs) | Python | Easy | 2026-12-20 |
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-12-19 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-19 |
