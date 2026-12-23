@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Strangers at the Door](./practice/python/strangers-at-the-door) | Python | Easy | 2026-12-03 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-02 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-12-02 |
-| [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Medium | 2026-12-01 |
+| [One Sitting](./practice/sql/one-sitting) | SQL | Medium | 2026-12-01 |
 | [The First Class Function](./practice/python/the-first-class-function) | Python | Medium | 2026-12-01 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-11-30 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-11-30 |
