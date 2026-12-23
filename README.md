@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [The Expander](./practice/python/the-expander) | Python | Medium | 2026-12-10 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-12-10 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-09 |
-| [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-12-09 |
+| [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-12-09 |
 | [The Solo Act](./practice/python/the-solo-act) | Python | Medium | 2026-12-08 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
 | [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-12-07 |
