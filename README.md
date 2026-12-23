@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-12-11 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-12-11 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-12-11 |
-| [The Dependency Resolver](./practice/python/the-dependency-resolver) | Python | Hard | 2026-12-10 |
+| [After You](./practice/python/after-you) | Python | Hard | 2026-12-10 |
 | [Quantile Calculator](./practice/python/quantile-calculator) | Python | Hard | 2026-12-10 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-12-10 |
 | [The Expander](./practice/python/the-expander) | Python | Medium | 2026-12-10 |
