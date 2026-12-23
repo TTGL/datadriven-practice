@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-09 |
 | [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-12-09 |
 | [The Solo Act](./practice/python/the-solo-act) | Python | Medium | 2026-12-08 |
-| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-08 |
+| [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
 | [Mobile vs Desktop Session Duration](./practice/sql/mobile-vs-desktop-session-duration) | SQL | Hard | 2026-12-07 |
 | [The Version Parade](./practice/python/the-version-parade) | Python | Medium | 2026-12-07 |
 | [Out of Nowhere](./practice/python/out-of-nowhere) | Python | Hard | 2026-12-06 |
