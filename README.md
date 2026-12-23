@@ -87,7 +87,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-11-18 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-18 |
 | [What the Card Remembers](./practice/python/what-the-card-remembers) | Python | Hard | 2026-11-18 |
-| [Power Users](./practice/sql/power-users) | SQL | Easy | 2026-11-18 |
+| [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-18 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-11-15 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-11-15 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-11-15 |
