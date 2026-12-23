@@ -75,7 +75,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-22 |
 | [Top-Heavy](./practice/python/top-heavy) | Python | Easy | 2026-11-22 |
 | [Hands Apart](./practice/python/hands-apart) | Python | Easy | 2026-11-21 |
-| [Q by Q](./practice/sql/q-by-q) | SQL | Medium | 2026-11-21 |
+| [Before the Freeze](./practice/sql/before-the-freeze) | SQL | Medium | 2026-11-21 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-11-20 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-11-20 |
 | [Carry the One](./practice/python/carry-the-one) | Python | Hard | 2026-11-20 |
