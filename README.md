@@ -79,7 +79,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-11-20 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-11-20 |
 | [Carry the One](./practice/python/carry-the-one) | Python | Hard | 2026-11-20 |
-| [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-11-20 |
+| [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-11-20 |
 | [The Listeners](./practice/python/the-listeners) | Python | Hard | 2026-11-19 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-19 |
 | [Days with More Edited Than Unedited Messages](./practice/sql/days-with-more-edited-than-unedited-messages) | SQL | Medium | 2026-11-19 |
