@@ -68,7 +68,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Common Ground](./practice/python/common-ground) | Python | Easy | 2026-11-26 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
 | [Small Bites Only](./practice/python/small-bites-only) | Python | Medium | 2026-11-25 |
-| [Biggest Deployment Decline](./practice/sql/biggest-deployment-decline) | SQL | Medium | 2026-11-24 |
+| [Under Observation](./practice/sql/under-observation) | SQL | Medium | 2026-11-24 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-11-24 |
 | [Three That Hold](./practice/python/three-that-hold) | Python | Medium | 2026-11-23 |
 | [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-11-23 |
