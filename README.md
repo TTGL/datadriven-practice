@@ -90,7 +90,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Power Users](./practice/sql/power-users) | SQL | Easy | 2026-11-18 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-11-15 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-11-15 |
-| [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-11-15 |
+| [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-11-15 |
 
 <!-- datadriven:index:end -->
 
