@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [The Weight of the Book](./practice/python/the-weight-of-the-book) | Python | Easy | 2026-12-18 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-12-18 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-17 |
-| [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
+| [Back to Our Roots](./practice/python/back-to-our-roots) | Python | Medium | 2026-12-16 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-16 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |
 | [The Shadow Cleaner](./practice/python/the-shadow-cleaner) | Python | Easy | 2026-12-15 |
