@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-12-11 |
 | [After You](./practice/python/after-you) | Python | Hard | 2026-12-10 |
 | [Quantile Calculator](./practice/python/quantile-calculator) | Python | Hard | 2026-12-10 |
-| [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-12-10 |
+| [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-12-10 |
 | [The Expander](./practice/python/the-expander) | Python | Medium | 2026-12-10 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-12-10 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-09 |
