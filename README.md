@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [The First Class Function](./practice/python/the-first-class-function) | Python | Medium | 2026-12-01 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-11-30 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-11-30 |
-| [The Word Families](./practice/python/the-word-families) | Python | Hard | 2026-11-29 |
+| [Family Letters](./practice/python/family-letters) | Python | Hard | 2026-11-29 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-29 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-11-28 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-11-28 |
