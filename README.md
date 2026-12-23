@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-12-12 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-12 |
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-12-11 |
-| [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-12-11 |
+| [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-12-11 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-12-11 |
 | [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-12-11 |
 | [The Dependency Resolver](./practice/python/the-dependency-resolver) | Python | Hard | 2026-12-10 |
