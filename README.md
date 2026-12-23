@@ -65,7 +65,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [The Trapped Pool](./practice/python/the-trapped-pool) | Python | Medium | 2026-11-27 |
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-11-27 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
-| [Dictionary Key Intersection](./practice/python/dictionary-key-intersection) | Python | Easy | 2026-11-26 |
+| [Common Ground](./practice/python/common-ground) | Python | Easy | 2026-11-26 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-11-25 |
 | [Small Bites Only](./practice/python/small-bites-only) | Python | Medium | 2026-11-25 |
 | [Biggest Deployment Decline](./practice/sql/biggest-deployment-decline) | SQL | Medium | 2026-11-24 |
