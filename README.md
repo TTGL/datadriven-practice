@@ -84,7 +84,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-11-19 |
 | [Days with More Edited Than Unedited Messages](./practice/sql/days-with-more-edited-than-unedited-messages) | SQL | Medium | 2026-11-19 |
 | [CDN Traffic by Day and Hour](./practice/sql/cdn-traffic-by-day-and-hour) | SQL | Medium | 2026-11-18 |
-| [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-11-18 |
+| [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-11-18 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-18 |
 | [What the Card Remembers](./practice/python/what-the-card-remembers) | Python | Hard | 2026-11-18 |
 | [Power Users](./practice/sql/power-users) | SQL | Easy | 2026-11-18 |
