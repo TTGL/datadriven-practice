@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-12-18 |
 | [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-17 |
 | [Prefix Based Word Replacement](./practice/python/prefix-based-word-replacement) | Python | Medium | 2026-12-16 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-12-16 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-16 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |
 | [The Shadow Cleaner](./practice/python/the-shadow-cleaner) | Python | Easy | 2026-12-15 |
 | [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-12-15 |
