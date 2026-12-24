@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [The Shadow Cleaner](./practice/python/the-shadow-cleaner) | Python | Easy | 2026-12-15 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-12-15 |
 | [Property Booking Platform](./practice/data_modeling/property-booking-platform) | Data Modeling | Medium | 2026-12-14 |
-| [The Repeat Review](./practice/python/the-repeat-review) | Python | Hard | 2026-12-14 |
+| [Word for Word](./practice/python/word-for-word) | Python | Hard | 2026-12-14 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Medium | 2026-12-14 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-12-13 |
