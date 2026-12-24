@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Vital Signs](./practice/python/vital-signs) | Python | Easy | 2026-12-20 |
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-12-19 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-19 |
-| [The Weight of the Book](./practice/python/the-weight-of-the-book) | Python | Easy | 2026-12-18 |
+| [The Heaviest Basket](./practice/python/the-heaviest-basket) | Python | Easy | 2026-12-18 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-12-18 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-17 |
 | [Back to Our Roots](./practice/python/back-to-our-roots) | Python | Medium | 2026-12-16 |
