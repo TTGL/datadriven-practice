@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-12-11 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-12-11 |
 | [After You](./practice/python/after-you) | Python | Hard | 2026-12-10 |
-| [Quantile Calculator](./practice/python/quantile-calculator) | Python | Hard | 2026-12-10 |
+| [Somewhere in Between](./practice/python/somewhere-in-between) | Python | Hard | 2026-12-10 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-12-10 |
 | [The Expander](./practice/python/the-expander) | Python | Medium | 2026-12-10 |
 | [Double Lives](./practice/sql/double-lives) | SQL | Medium | 2026-12-10 |
