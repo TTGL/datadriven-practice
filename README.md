@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [After You](./practice/python/after-you) | Python | Hard | 2026-12-10 |
 | [Somewhere in Between](./practice/python/somewhere-in-between) | Python | Hard | 2026-12-10 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-12-10 |
-| [The Expander](./practice/python/the-expander) | Python | Medium | 2026-12-10 |
+| [The Long Version](./practice/python/the-long-version) | Python | Medium | 2026-12-10 |
 | [Double Lives](./practice/sql/double-lives) | SQL | Medium | 2026-12-10 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-09 |
 | [Starting From Nothing](./practice/python/starting-from-nothing) | Python | Easy | 2026-12-09 |

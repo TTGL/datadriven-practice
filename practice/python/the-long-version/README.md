@@ -1,8 +1,8 @@
-# The Expander
+# The Long Version
 
-*What goes in small comes out big.*
+*The short version left nothing out*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_expander)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_long_version)
 
 ## How it went
 
