@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-12-13 |
 | [The Spaces Between](./practice/python/the-spaces-between) | Python | Hard | 2026-12-13 |
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-12-12 |
-| [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-12 |
+| [Per My Last Message](./practice/sql/per-my-last-message) | SQL | Hard | 2026-12-12 |
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-12-11 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-12-11 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-12-11 |
