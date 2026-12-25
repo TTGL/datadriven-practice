@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Medium | 2026-12-25 |
 | [The Crowded Doorstep](./practice/python/the-crowded-doorstep) | Python | Medium | 2026-12-24 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-24 |
 | [The Clearance Shelf](./practice/python/the-clearance-shelf) | Python | Medium | 2026-12-21 |
