@@ -1,6 +1,6 @@
 # Out of Nowhere
 
-*Every stream has a rhythm. Find the readings that break it.*
+*Moments ago the readings seemed normal*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/out_of_nowhere)
 
