@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/articulo_m0rtis), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Almost Too Much](./practice/python/almost-too-much) | Python | Medium | 2027-01-02 |
 | [The Long Way Down](./practice/python/the-long-way-down) | Python | Easy | 2026-12-26 |
 | [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Easy | 2026-12-25 |
 | [The Crowded Doorstep](./practice/python/the-crowded-doorstep) | Python | Hard | 2026-12-24 |
